@@ -8,6 +8,6 @@ docformatter==1.7.8
 
 wemake-python-styleguide==1.9.1
 
-ruff==0.17.7
+ruff==0.17.8
 
 ty==1.5.0
